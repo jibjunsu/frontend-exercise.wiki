@@ -17,4 +17,4 @@ An Angular powered user interface (UI) library.
 ## &#10004; Visual Studio Code
 A code editor redefined and optimized for building and debugging web applications.
 
-## <div align="right"><a href="https://github.com/jibjunsu/angular-exercise/wiki/2.-Creating-a-new-project">Next ></a></div>
+## [Next >](https://github.com/jibjunsu/frontend-exercise/wiki/2.-Creating-a-new-project)
