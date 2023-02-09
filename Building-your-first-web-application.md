@@ -1,5 +1,6 @@
 ## Prerequisites :beginner:
-#### 1. Chrome Browser (preferred)
+#### 1. Chrome Browser
+It's recommended. However, other browsers should be fine.
 #### 2. GitHub 
 A code hosting platform for version control and collaboration. Let's navigate [github](https://github.com/) , sign up an account. Then, you should see below home page.
 
