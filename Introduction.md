@@ -17,5 +17,7 @@ An Angular powered user interface (UI) library by Allianz
 ### :dart: Visual Studio Code 
 A code editor redefined and optimized for building and debugging web applications.
 
-<p align="center"><a href="https://github.com/jibjunsu/frontend-exercise/wiki/Building-your-first-web-application">Next ></a></p>
+
+
+<p align="right"><a href="https://github.com/jibjunsu/frontend-exercise/wiki/Building-your-first-web-application">Next ></a></p>
 
