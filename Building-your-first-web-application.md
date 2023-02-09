@@ -2,17 +2,17 @@
 #### 1. Chrome Browser
 It's recommended. However, other browsers should be fine.
 #### 2. GitHub 
-A code hosting platform for version control and collaboration. Let's navigate [github](https://github.com/) , sign up an account. Then, you should see below home page.
+A code hosting platform for version control and collaboration. Let's navigate [GitHub](https://github.com/) , sign up an account. Then, you should see below home page.
 
 <img src="https://user-images.githubusercontent.com/8939566/217783313-7d7ba830-8e94-430c-8c4b-c466846addb8.png" width="400">
 
 #### 3. Gitpod
-An open-source application for ready-to-code development environments. Let's navigate [gitpod](https://gitpod.io/workspaces/) , create an account using Github that you have done before. Then, selecting "VS Code Browser" as you can see below:
+An open-source application for ready-to-code development environments. Let's navigate [Gitpod](https://gitpod.io/workspaces/) , create an account using Github that you have done before. Then, selecting "VS Code Browser" as you can see below:
 
 <img src="https://user-images.githubusercontent.com/8939566/217781978-091ff8ff-4eb9-46ab-a60f-535b253d6ffd.png" width="300">
 
 
-Clicking at "Continue" button, you should now see below Gitpod workspaces page.
+Clicking at "Continue" button, you should now see below Gitpod workspaces.
 
 <img src="https://user-images.githubusercontent.com/8939566/217784570-b869bde5-527d-4319-95b3-87d0490355a5.png" width="400">
 
