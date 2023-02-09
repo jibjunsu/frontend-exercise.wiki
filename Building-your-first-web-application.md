@@ -1,4 +1,4 @@
-## Prerequisites
+## Prerequisites :beginner:
 * Chrome browser
 * github
 * gitpod
@@ -8,7 +8,7 @@
 
 We will build a basic insurance app. Here is how our final app looks!
 <br/>
-<img src="https://github.com/jibjunsu/frontend-exercise/blob/survey/src/assets/img/survey-page.PNG" width="300">
+<img src="https://github.com/jibjunsu/frontend-exercise/blob/main/src/assets/insurance-app.PNG" width="500">
 
 ## Set up your application :books:
 To install the Angular CLI, run the following command in your terminal:
