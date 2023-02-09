@@ -18,7 +18,12 @@ Clicking at "Continue" button, you should now see below Gitpod workspaces.
 
 
 
+## What you'll build :rocket: 
 
+We will build a basic insurance app. Here is how our final app looks!
+
+
+<img src="https://github.com/jibjunsu/frontend-exercise/blob/main/src/assets/insurance-app.PNG" width="500">
 
 <p align="center"><a href="https://github.com/jibjunsu/frontend-exercise/wiki/Introduction">< Previous</a>&nbsp;&nbsp;&nbsp;<a href="#">Next ></a></p>
 
