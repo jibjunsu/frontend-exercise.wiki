@@ -23,6 +23,10 @@ We will build a basic insurance app. Here is how our final app looks!
 
 
 
+<pre>
+npm install -g @angular/cli
+</pre>
+
 
 <p align="right"><a href="https://github.com/jibjunsu/frontend-exercise/wiki/Introduction">< Previous</a>
 
