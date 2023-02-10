@@ -22,12 +22,6 @@ We will build a basic insurance app. Here is how our final app looks!
 <img src="https://github.com/jibjunsu/frontend-exercise/blob/main/src/assets/insurance-app.PNG" width="500">
 
 
-
-<pre>
-npm install -g @angular/cli
-</pre>
-
-
 <p align="right"><a href="https://github.com/jibjunsu/frontend-exercise/wiki/Introduction">< Previous</a>
 
 
