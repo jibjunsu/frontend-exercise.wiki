@@ -15,6 +15,8 @@ By clicking the "Continue" button, you should now see the Gitpod workspaces belo
 
 <img src="https://user-images.githubusercontent.com/8939566/217784570-b869bde5-527d-4319-95b3-87d0490355a5.png" width="250">
 
+***
+
 ## What you'll build :rocket: 
 
 We will build a basic insurance app. Here is how our final app looks!
