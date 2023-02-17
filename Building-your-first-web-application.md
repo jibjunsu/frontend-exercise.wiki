@@ -13,7 +13,7 @@ An open-source application for ready-to-code development environments. Let's nav
 
 By clicking the "Continue" button, you should now see the Gitpod workspaces below, indicating that your environment is **ready for coding!**
 
-<img src="https://user-images.githubusercontent.com/8939566/217784570-b869bde5-527d-4319-95b3-87d0490355a5.png" width="250">
+<img src="https://user-images.githubusercontent.com/8939566/217784570-b869bde5-527d-4319-95b3-87d0490355a5.png" width="300">
 
 
 
