@@ -11,17 +11,10 @@ An open-source application for ready-to-code development environments. Let's nav
 
 <img src="https://user-images.githubusercontent.com/8939566/217781978-091ff8ff-4eb9-46ab-a60f-535b253d6ffd.png" width="250">
 
-By clicking the "Continue" button, you should now see the Gitpod workspaces below, indicating that your environment is ready for coding.
+By clicking the "Continue" button, you should now see the Gitpod workspaces below, indicating that your environment is **ready for coding!**
 
 <img src="https://user-images.githubusercontent.com/8939566/217784570-b869bde5-527d-4319-95b3-87d0490355a5.png" width="250">
 
-***
-
-## What you'll build :rocket: 
-
-We will build a basic insurance app. Here is how our final app looks!
-
-<img src="https://github.com/jibjunsu/frontend-exercise/blob/main/src/assets/insurance-app.PNG" width="500">
 
 
 <p align="right"><a href="https://github.com/jibjunsu/frontend-exercise/wiki/Introduction">< Previous</a>
